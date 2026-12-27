@@ -1,0 +1,17 @@
+method,position,event,count,total,percent,low_95_pct,high_95_pct
+Lateral,All,complete,16,30,53.3,36.1,69.8
+Lateral,All,carried,16,30,53.3,36.1,69.8
+Lateral,All,released given carry,16,16,100.0,80.6,100
+Lateral,Center,complete,6,6,100.0,61.0,100
+Lateral,Left,complete,6,6,100.0,61.0,100
+Lateral,Right,complete,0,6,0.0,0,39.0
+Lateral,Away,complete,2,6,33.3,9.7,70.0
+Lateral,Toward,complete,2,6,33.3,9.7,70.0
+Top-down,All,complete,12,30,40.0,24.6,57.7
+Top-down,All,carried,19,30,63.3,45.5,78.1
+Top-down,All,released given carry,12,19,63.2,41.0,80.9
+Top-down,Center,complete,6,6,100.0,61.0,100
+Top-down,Left,complete,3,6,50.0,18.8,81.2
+Top-down,Right,complete,0,6,0.0,0,39.0
+Top-down,Away,complete,2,6,33.3,9.7,70.0
+Top-down,Toward,complete,1,6,16.7,3.0,56.4

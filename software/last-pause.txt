@@ -1,0 +1,7 @@
+2026-12-24T08:04:21 teach elbow_flex feedback gap 4.08 for 0.37s
+shoulder_pan: measured 3.34, prior target 3.74
+shoulder_lift: measured -43.38, prior target -43.09
+elbow_flex: measured 48.44, prior target 45.04
+wrist_flex: measured 53.85, prior target 53.12
+wrist_roll: measured -4.62, prior target -4.53
+gripper: measured 0.94, prior target 0.94

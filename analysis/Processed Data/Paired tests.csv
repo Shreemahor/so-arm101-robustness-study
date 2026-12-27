@@ -1,0 +1,5 @@
+event,pairs,both,lateral_only,top_only,neither,exact_mcnemar_p
+Complete task,30,11,5,1,13,0.21875
+Carried to drop,30,15,1,4,10,0.375
+Failed release per attempt,30,0,0,7,23,0.015625
+Released when both carried,15,11,4,0,0,0.125

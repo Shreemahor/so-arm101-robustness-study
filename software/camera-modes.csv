@@ -1,0 +1,4 @@
+test,status,requested,received,measured_fps,incoming_flags,saved_flags,read_errors,long_gaps,encoder_drops,saved_frames,notes
+1,REVIEW,1280x720  30 fps  MJPG,1280x720 MJPG,30.05,10,10,0,0,0,451,brief image changes
+2,REVIEW,1920x1080  30 fps  MJPG,1920x1080 MJPG,30.04,8,8,0,0,0,451,brief image changes
+3,REVIEW,640x480  30 fps  YUY2,640x480 YUY2,22.65,0,0,0,10,0,342,"rate off target, gaps or lost frames"

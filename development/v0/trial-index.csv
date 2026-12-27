@@ -1,0 +1,8 @@
+﻿trial,score,sequence,samples,elapsed_s,trace,video,include_pilot_pickup,formal_evaluation,grip_mean_1380_1550,pan_change_deg_1190_1270,observation
+1,empty,complete,2836,95.773,home-20261224-084911-740259.csv,,no,no,2.6012,-10.901,Empty clearance pass.
+2,failure,complete,2836,95.798,home-20261224-085208-851638.csv,,yes,no,2.6012,-10.901,Operator reported a small push and miss.
+3,failure,complete,2836,95.794,home-20261224-085518-676736.csv,,yes,no,2.6012,-10.989,Operator reported a small push and miss.
+4,failure,complete,2836,96.223,home-20261224-090829-223136.csv,Trial 4.mp4,yes,no,2.6012,-10.989,20.5–23.5 s hand adjustment. Near 39–41 s the star appears to shift as the jaws close.
+5,failure,complete,2836,96.278,home-20261224-091150-496735.csv,Trial 5.mp4,yes,no,2.6012,-10.901,36–42 s the nearer point overlaps a finger in the image. Closure leaves the star on the paper.
+6,unscored,complete,2835,96.291,home-20261224-091455-623228.csv,Trial 6 (unscored).mp4,no,no,2.6012,-10.989,37–42 s the star is displaced. The reset was missed. Keep this run unscored.
+7,failure,complete,2836,96.38,home-20261224-091809-275782.csv,Trial 7.mp4,yes,no,2.6012,-10.901,37–43 s the text has a different orientation. A jaw grazes a protruding point and the star remains.

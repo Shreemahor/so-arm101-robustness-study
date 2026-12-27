@@ -1,0 +1,10 @@
+scenario,pairs,lateral,top_down,gap_points,p
+Scored,30,16,12,13.3,0.21875
+Remove pairs with a retry,27,16,12,14.8,0.21875
+Remove pair with T37,29,15,11,13.8,0.21875
+Remove block 1,25,13,9,16.0,0.21875
+Remove block 2,25,14,10,16.0,0.21875
+Remove block 3,25,13,10,12.0,0.375
+Remove block 4,25,13,10,12.0,0.25
+Remove block 5,25,14,11,12.0,0.375
+Remove block 6,25,13,10,12.0,0.375

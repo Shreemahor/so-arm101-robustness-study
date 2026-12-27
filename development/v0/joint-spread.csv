@@ -1,0 +1,7 @@
+﻿joint,units,max_range_1320_1355
+shoulder_pan,degrees,0.0879
+shoulder_lift,degrees,0.1758
+elbow_flex,degrees,0.1758
+wrist_flex,degrees,0.0
+wrist_roll,degrees,0.0
+gripper,scale,0.2168

@@ -1,0 +1,4 @@
+V0-R
+Source: star-v1-20261225-105545-034190.csv
+Plan fingerprint: 702500d78b816d9cfe2846cd34d46eafc7f47611c72ef1eba4f90d17edb28e10
+Generated offline from the saved source and code. Target angles are degrees and the grip uses normalized units. The live start alignment and measured return checks are in the raw traces.

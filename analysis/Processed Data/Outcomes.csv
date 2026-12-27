@@ -1,0 +1,11 @@
+method,position,success,push,slip,release_failure
+Lateral,Center,6,0,0,0
+Lateral,Left,6,0,0,0
+Lateral,Right,0,2,4,0
+Lateral,Away,2,1,3,0
+Lateral,Toward,2,2,2,0
+Top-down,Center,6,0,0,0
+Top-down,Left,3,0,0,3
+Top-down,Right,0,3,3,0
+Top-down,Away,2,0,0,4
+Top-down,Toward,1,2,3,0

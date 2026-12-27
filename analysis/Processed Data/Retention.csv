@@ -1,0 +1,5 @@
+marks,early_fail,early_carry,late_fail,late_carry,two_sided_fisher_p
+All,2,9,5,10,0.349845
+Left + Away,2,6,5,6,0.242424
+Left,0,3,3,3,0.1
+Away,2,3,2,3,1.0
