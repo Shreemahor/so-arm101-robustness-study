@@ -19,5 +19,3 @@ These six examples illustrate the outcomes. Use [the complete trial log](../data
 ## Recording details
 
 The full-length H.264 copies preserve the frame counts, 640 × 480 resolution and 30 fps playback rate. Gaps and repeated frames remain. The preview GIFs show only the indicated time windows. For offline viewing, open the MP4 files beside this guide. The [clip index](clip-index.csv) lists filenames and checksums.
-
-The project's original code, documentation, data, photographs and videos are available under the [MIT License](../LICENSE). Third-party materials retain their own terms.
