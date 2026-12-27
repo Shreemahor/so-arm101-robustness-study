@@ -5,6 +5,12 @@
 </p>
 
 <p align="center">
+  <a href="https://shreemahor.github.io/so-arm101-robustness-study/">
+    Project Website
+  </a>
+</p>
+
+<p align="center">
   <a href="videos/README.md"><img src="assets/header/center-vs-right.gif" width="768" alt="Two wrist views of the same lateral motion. T09 lifts the centered star. In T27, the star starts 10 mm to the right and slips out."></a>
   <br>
   <sub>Same lateral motion - Two starting positions - 2x speed</sub>
