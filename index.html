@@ -152,9 +152,24 @@ h1{font-size:clamp(34px,4.48vw,56px);line-height:1.08;letter-spacing:-.048em;fon
 .track span{display:block;width:100%;height:100%;background:var(--teal);transition:width .25s}
 #bar-t{background:var(--rust)}
 #detail{margin-top:20px;font-size:15px;line-height:1.45;min-height:2.9em}
-.below{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-top:20px}
-.below p{max-width:70ch}
-.below a{flex:none}
+.below{margin-top:18px;text-wrap:pretty}
+.chart-head{margin:32px 0 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line)}
+.chart-head [role=tablist]{display:flex;gap:clamp(16px,3vw,36px)}
+.chart-head [role=tab]{padding:12px 0;margin-bottom:-1px;border-bottom:3px solid transparent;font-size:16px;font-weight:600;color:var(--muted);line-height:1.3}
+.chart-head [role=tab]:hover,.chart-head [aria-selected=true]{color:var(--teal)}
+.chart-head [aria-selected=true]{border-color:var(--teal)}
+.chart-head span{font-size:14px;color:var(--muted)}
+.chart-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.chart-pair a{display:block;cursor:zoom-in;border:1px solid var(--line)}
+.chart-pair a:hover{border-color:var(--teal)}
+.chart-pair img{width:100%;height:auto}
+@media(max-width:810px){
+  .chart-head{display:block;border:0;margin:24px 0 12px}
+  .chart-head [role=tablist]{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;border-bottom:1px solid var(--line)}
+  .chart-head [role=tab]{font-size:14px;text-wrap:balance}
+  .chart-head span{display:block;margin-top:10px;font-size:13px}
+  .chart-pair{grid-template-columns:minmax(0,1fr);gap:16px}
+}
 .method-grid{display:grid;grid-template-columns:1.36fr 1fr;gap:32px 4%;align-items:start}
 .method-grid .copy{align-self:start}
 .player,.archive{display:grid;grid-template-columns:1.05fr 1fr;gap:6%;align-items:start}
@@ -223,7 +238,7 @@ body:has(dialog[open]){overflow:hidden}
   .lead,.method-grid,.finding,.archive,.player,.observation{grid-template-columns:1fr;gap:24px}
   .lead{margin-bottom:26px}.lead>p,.lead>div:last-child>p{font-size:17px}.finding p{max-width:56ch}
   .board{grid-template-columns:1fr;margin-top:32px}.map{min-height:305px;border:0;border-bottom:1px solid var(--line)}
-  .below{flex-direction:column;gap:14px}.copy p{max-width:100%}.trio{gap:6px;margin-top:16px}
+  .copy p{max-width:100%}.trio{gap:6px;margin-top:16px}
   .clip{padding-block:13px}.foot{flex-wrap:wrap}.dark .lead{gap:14px}.observation{gap:32px}
   .observation .wear{order:-1}.archive{gap:32px}
   .lightbox{width:100vw;height:100dvh;margin:0;border-radius:0}.lightbox .tools{font-size:14px;gap:7px;padding-inline:12px}
@@ -345,7 +360,41 @@ body:has(dialog[open]){overflow:hidden}
   </div>
   <div class="below">
     <p class="note">The difference in success rates between the two methods wasn't statistically significant (p = 0.219). The difference across the five starting positions was (p = 0.00035). <a href="https://github.com/Shreemahor/so-arm101-robustness-study/blob/main/analysis/Methods.md">Statistical methods</a></p>
-    <a href="analysis/Start.html" data-view="Six views of the experiment" class="textlink">Explore all six charts →</a>
+  </div>
+  <div id="charts">
+    <div class="chart-head">
+      <div role="tablist" aria-label="Trial charts">
+        <button type="button" role="tab" id="tab-success" aria-controls="charts-success" aria-selected="true">Success rates</button>
+        <button type="button" role="tab" id="tab-grasp" aria-controls="charts-grasp" aria-selected="false" tabindex="-1">Pickup &amp; release</button>
+        <button type="button" role="tab" id="tab-blocks" aria-controls="charts-blocks" aria-selected="false" tabindex="-1">Blocks &amp; retries</button>
+      </div>
+      <span>Select a chart to enlarge it</span>
+    </div>
+    <div class="chart-pair" role="tabpanel" id="charts-success" aria-labelledby="tab-success">
+      <a href="analysis/Start.html#p1" data-view="Trial charts">
+        <img loading="lazy" width="1800" height="1200" src="analysis/Charts/01-Full-task.png" alt="Full task. Lateral completed 16 of 30 drops and top-down completed 12 of 30. The difference was not statistically significant.">
+      </a>
+      <a href="analysis/Start.html#p2" data-view="Trial charts">
+        <img loading="lazy" width="1800" height="1200" src="analysis/Charts/02-Position.png" alt="Successful drops by position, out of 12 each. Center 12, left 9, right 0, away 4, toward 3.">
+      </a>
+    </div>
+    <div class="chart-pair" role="tabpanel" id="charts-grasp" aria-labelledby="tab-grasp" hidden>
+      <a href="analysis/Start.html#p3" data-view="Trial charts">
+        <img loading="lazy" width="1800" height="1200" src="analysis/Charts/03-Stages.png" alt="Task stages. Top-down carried 19 stars and released 12. Lateral released all 16 it carried.">
+      </a>
+      <a href="analysis/Start.html#p4" data-view="Trial charts">
+        <img loading="lazy" width="1800" height="1200" src="analysis/Charts/04-Failures.png" alt="Failure modes. Lateral had 9 slips and 5 pushes. Top-down had 6 slips, 5 pushes and 7 failed releases.">
+      </a>
+    </div>
+    <div class="chart-pair" role="tabpanel" id="charts-blocks" aria-labelledby="tab-blocks" hidden>
+      <a href="analysis/Start.html#p5" data-view="Trial charts">
+        <img loading="lazy" width="1800" height="1200" src="analysis/Charts/05-Blocks.png" alt="Failed releases by block. Top-down had two in the first three blocks and five in the last three.">
+      </a>
+      <a href="analysis/Start.html#p6" data-view="Trial charts">
+        <img loading="lazy" width="1800" height="1200" src="analysis/Charts/06-Sensitivity.png" alt="Sensitivity analysis. Excluding the matched pairs with retries left the four-drop difference unchanged.">
+      </a>
+    </div>
+    <noscript><a href="analysis/Start.html">View all six charts</a></noscript>
   </div>
 </section>
 <section id="method" class="wrap chapter" aria-labelledby="method-title">
@@ -601,6 +650,26 @@ video.addEventListener('error',()=>{
   $('#video-info').textContent='Playback unavailable here. Use the download link for the full MP4.';
 });
 
+const chartTabs=$$('#charts [role=tab]');
+function showCharts(selected){
+  chartTabs.forEach(tab=>{
+    const active=tab===selected;
+    tab.setAttribute('aria-selected',String(active));
+    tab.tabIndex=active?0:-1;
+    $('#'+tab.getAttribute('aria-controls')).hidden=!active;
+  });
+}
+chartTabs.forEach((tab,i)=>{
+  tab.onclick=()=>showCharts(tab);
+  tab.addEventListener('keydown',e=>{
+    const n=chartTabs.length;
+    const next={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];
+    if(!Number.isInteger(next)||e.altKey||e.metaKey||e.ctrlKey)return;
+    e.preventDefault();
+    showCharts(chartTabs[next]);
+    chartTabs[next].focus();
+  });
+});
 const dialog=$('dialog'),frame=$('iframe');
 if(typeof dialog.showModal==='function'){
   let trigger;
